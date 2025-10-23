@@ -9,6 +9,8 @@ environment:
 
 dependencies:
   bloc: ^9.0.1
+  bloc_concurrency: ^0.3.0
+  dio: ^5.9.0
   equatable: ^2.0.7
   flutter:
     sdk: flutter
@@ -18,15 +20,30 @@ dependencies:
   intl: ^0.20.2
   json_annotation: ^4.9.0
   meta: ^1.16.0
+  stream_transform: ^2.0.0
   uuid: ^4.5.1
 
 dev_dependencies:
   bloc_test: ^10.0.0
   flutter_test:
     sdk: flutter
+  flutter_launcher_icons: ^0.13.1
   mocktail: ^1.0.4
   very_good_analysis: ^10.0.0
 
 flutter:
   generate: true
   uses-material-design: true
+  # Asegúrate de que el archivo exista en assets/icons/ y ajusta la extensión
+  # si es necesario (por ejemplo icons.png o icons.jpg).
+  assets:
+    - assets/icons/icons.jpg
+
+
+# Configuración para flutter_launcher_icons
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/icons.jpg
+  adaptive_icon_background: '#ffffff'
+  adaptive_icon_foreground: assets/icons/icons.jpg

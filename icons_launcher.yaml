@@ -1,0 +1,12 @@
+# Configuración para icons_launcher (archivo independiente)
+icons_launcher:
+  image_path: assets/icons/icons.jpg
+  platforms:
+    android:
+      generate: true
+    ios:
+      generate: true
+    macos:
+      generate: true
+    windows:
+      generate: true
